@@ -1,0 +1,17 @@
+==========================================
+        MONTHLY EXPENSE SUMMARY REPORT     
+==========================================
+Total Spending   : $29400.0
+Average Spending : $4900.0
+
+------------------------------------------
+BREAKDOWN BY CATEGORY:
+- TRAVEL: $300.0
+- FOOD: $5100.0
+- SHOPPING: $24000.0
+
+------------------------------------------
+⚠️ SUSPICIOUS ACTIVITY DETECTED:
+[WARNING] Double charges / Duplicate transactions detected: 2 items flag.
+[WARNING] Potential food spending binge days detected.
+==========================================
