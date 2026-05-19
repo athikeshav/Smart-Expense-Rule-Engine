@@ -7,8 +7,8 @@ Average Spending : $4900.0
 ------------------------------------------
 BREAKDOWN BY CATEGORY:
 - TRAVEL: $300.0
-- FOOD: $5100.0
 - SHOPPING: $24000.0
+- FOOD: $5100.0
 
 ------------------------------------------
 ⚠️ SUSPICIOUS ACTIVITY DETECTED:
